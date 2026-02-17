@@ -1,0 +1,109 @@
+Dataset Overview
+
+This dataset contains economic indicators for a selected group of countries for the year 2020. It is used to demonstrate data manipulation, summarization, and reshaping techniques.
+
+Variables Description
+1. Country
+
+Description: Name of the country.
+
+Type: Categorical (text)
+
+Unit: N/A
+
+Notes: Represents the official country name.
+
+2. CountryCode
+
+Description: Three-letter country abbreviation.
+
+Type: Categorical (text)
+
+Unit: N/A
+
+Notes: Standard country code used for identification.
+
+3. GDP_Rank
+
+Description: Global ranking of the country by GDP.
+
+Type: Numeric (integer)
+
+Unit: Rank (count)
+
+Notes: Lower values indicate higher economic ranking.
+
+4. GDP_Value
+
+Description: Gross Domestic Product value.
+
+Type: Numeric
+
+Unit: USD (millions)
+
+Notes: Represents approximate GDP for the year 2020.
+
+5. Income_Group
+
+Description: Economic income classification of the country.
+
+Type: Categorical (text)
+
+Unit: N/A
+
+Notes: Categories include high income, upper middle income, and lower middle income.
+
+6. Year
+
+Description: Year of the recorded data.
+
+Type: Numeric (integer)
+
+Unit: Year
+
+Notes: All records correspond to 2020.
+
+Computed Variables
+Average_GDP_Rank
+
+Description: Mean GDP rank within each income group.
+
+Type: Numeric
+
+Unit: Rank
+
+Method: Calculated using grouped summary statistics.
+
+Total_GDP
+
+Description: Total GDP aggregated by income group.
+
+Type: Numeric
+
+Unit: USD (millions)
+
+Method: Sum of GDP_Value per income group.
+
+Country_Count
+
+Description: Number of countries in each income group.
+
+Type: Numeric (integer)
+
+Unit: Count
+
+Method: Calculated using group counts.
+
+Data Transformations
+
+Column selection: Extracted key variables for focused analysis.
+
+Filtering: Selected top-ranked GDP countries.
+
+Sorting: Ordered countries by GDP rank.
+
+Grouping & summarization: Aggregated statistics by income group.
+
+Reshaping: Converted data between long and wide formats.
+
+Validation: Checked dataset for missing values.
